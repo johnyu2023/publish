@@ -1,5 +1,15 @@
 [
   {
+    "url": "/math/junior-high-math-overview",
+    "title": "初中数据概览",
+    "date": "2026-12-12",
+    "tags": [
+      "初中数学",
+      "Markmap"
+    ],
+    "description": "用一张思维导图梳理六至八年级各学期的初中数学知识点。"
+  },
+  {
     "url": "/system/test-markmap",
     "title": "Markmap 思维导图测试",
     "date": "2026-12-12",

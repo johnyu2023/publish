@@ -1,4 +1,19 @@
 {
+  "math": {
+    "name": "数学之美",
+    "description": "从直观例子出发，探索数学中的规律与证明",
+    "count": 1,
+    "latestArticle": {
+      "url": "/math/junior-high-math-overview",
+      "title": "初中数据概览",
+      "date": "2026-12-12",
+      "tags": [
+        "初中数学",
+        "Markmap"
+      ],
+      "description": "用一张思维导图梳理六至八年级各学期的初中数学知识点。"
+    }
+  },
   "system": {
     "name": "System",
     "description": "关于System的文章",

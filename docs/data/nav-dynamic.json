@@ -52,5 +52,14 @@
     "count": 9,
     "order": 50,
     "type": "dynamic"
+  },
+  {
+    "text": "数学之美",
+    "link": "/math/junior-high-math-overview",
+    "category": "math",
+    "description": "从直观例子出发，探索数学中的规律与证明",
+    "count": 1,
+    "order": 50,
+    "type": "dynamic"
   }
 ]

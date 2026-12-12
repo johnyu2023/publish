@@ -81,9 +81,31 @@
         ],
         "description": ""
       }
+    },
+    "math": {
+      "name": "数学之美",
+      "description": "从直观例子出发，探索数学中的规律与证明",
+      "count": 1,
+      "latestArticle": {
+        "url": "/math/junior-high-math-overview",
+        "title": "初中数据概览",
+        "date": "2026-12-12",
+        "tags": [
+          "初中数学",
+          "Markmap"
+        ],
+        "description": "用一张思维导图梳理六至八年级各学期的初中数学知识点。"
+      }
     }
   },
   "latestArticles": [
+    {
+      "category": "math",
+      "categoryName": "数学之美",
+      "title": "初中数据概览",
+      "date": "2026-12-12",
+      "url": "/math/junior-high-math-overview"
+    },
     {
       "category": "fullstack",
       "categoryName": "全栈开发",
@@ -146,15 +168,8 @@
       "title": "面向对象的三种面孔",
       "date": "2026-10-23",
       "url": "/fullstack/python-javascript-java-oop"
-    },
-    {
-      "category": "ai",
-      "categoryName": "人工智能",
-      "title": "RAG 落地之痛",
-      "date": "2026-10-12",
-      "url": "/ai/rag_retrieval_pipeline"
     }
   ],
-  "totalArticles": 119,
-  "generatedAt": "2026-12-12T02:44:39.261Z"
+  "totalArticles": 120,
+  "generatedAt": "2026-12-12T03:24:42.162Z"
 }
