@@ -1,5 +1,32 @@
 [
   {
+    "url": "/fullstack/ai-agent-idempotency",
+    "title": "AI Agent 的接口幂等性",
+    "date": "2026-11-29",
+    "tags": [
+      "幂等性"
+    ],
+    "description": ""
+  },
+  {
+    "url": "/fullstack/zeromq-patterns",
+    "title": "ZMQ 通信模式与可靠性",
+    "date": "2026-11-20",
+    "tags": [
+      "ZMQ"
+    ],
+    "description": ""
+  },
+  {
+    "url": "/fullstack/c-language-course-learning-01",
+    "title": "C语言学习笔记1",
+    "date": "2026-11-19",
+    "tags": [
+      "C"
+    ],
+    "description": ""
+  },
+  {
     "url": "/ai/langfuse-guide",
     "title": "Langfuse 入门",
     "date": "2026-11-16",

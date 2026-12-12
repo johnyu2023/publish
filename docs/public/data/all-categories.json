@@ -1,4 +1,18 @@
 {
+  "fullstack": {
+    "name": "全栈开发",
+    "description": "全栈开发势不可挡",
+    "count": 36,
+    "latestArticle": {
+      "url": "/fullstack/ai-agent-idempotency",
+      "title": "AI Agent 的接口幂等性",
+      "date": "2026-11-29",
+      "tags": [
+        "幂等性"
+      ],
+      "description": ""
+    }
+  },
   "ai": {
     "name": "人工智能",
     "description": "关于人工智能的文章",
@@ -11,23 +25,6 @@
         "Langfuse"
       ],
       "description": ""
-    }
-  },
-  "fullstack": {
-    "name": "全栈开发",
-    "description": "全栈开发势不可挡",
-    "count": 33,
-    "latestArticle": {
-      "url": "/fullstack/two-agent-workflow",
-      "title": "双 Agent 编程工作流",
-      "date": "2026-11-05",
-      "tags": [
-        "Agent",
-        "SDD",
-        "Codex",
-        "Claude Code"
-      ],
-      "description": "构建可验证的 AI 辅助编程工作流：规范驱动、角色分工与独立审核"
     }
   },
   "trader": {

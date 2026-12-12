@@ -31,10 +31,10 @@
   },
   {
     "text": "全栈开发",
-    "link": "/fullstack/two-agent-workflow",
+    "link": "/fullstack/ai-agent-idempotency",
     "category": "fullstack",
     "description": "全栈开发势不可挡",
-    "count": 33,
+    "count": 36,
     "order": 50,
     "type": "dynamic"
   },
