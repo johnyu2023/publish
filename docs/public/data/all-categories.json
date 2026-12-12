@@ -1,4 +1,18 @@
 {
+  "system": {
+    "name": "System",
+    "description": "关于System的文章",
+    "count": 6,
+    "latestArticle": {
+      "url": "/system/test-markmap",
+      "title": "Markmap 思维导图测试",
+      "date": "2026-12-12",
+      "tags": [
+        "Markmap"
+      ],
+      "description": "用勾股定理测试思维导图的分支、缩放和数学公式"
+    }
+  },
   "fullstack": {
     "name": "全栈开发",
     "description": "全栈开发势不可挡",
@@ -77,20 +91,6 @@
         "Audio Caption"
       ],
       "description": ""
-    }
-  },
-  "system": {
-    "name": "System",
-    "description": "关于System的文章",
-    "count": 5,
-    "latestArticle": {
-      "url": "/system/history",
-      "title": "网站开发历史",
-      "date": "2026-01-08",
-      "tags": [
-        "History"
-      ],
-      "description": "记录本站开发的重要节点"
     }
   },
   "foundation": {

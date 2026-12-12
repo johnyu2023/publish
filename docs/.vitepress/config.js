@@ -94,6 +94,9 @@ export default defineConfig({
         if (info.startsWith('mermaid')) {
           return `<Mermaid code="${encodeURIComponent(tokens[idx].content)}" />`
         }
+        if (info.split(/\s+/, 1)[0] === 'markmap') {
+          return `<Markmap code="${encodeURIComponent(tokens[idx].content)}" />`
+        }
         return defaultFence(...args)
       }
     }

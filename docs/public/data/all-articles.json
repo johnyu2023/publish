@@ -1,5 +1,14 @@
 [
   {
+    "url": "/system/test-markmap",
+    "title": "Markmap 思维导图测试",
+    "date": "2026-12-12",
+    "tags": [
+      "Markmap"
+    ],
+    "description": "用勾股定理测试思维导图的分支、缩放和数学公式"
+  },
+  {
     "url": "/fullstack/ai-agent-idempotency",
     "title": "AI Agent 的接口幂等性",
     "date": "2026-11-29",

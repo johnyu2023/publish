@@ -26,6 +26,9 @@
     "vitepress-sidebar": "^1.33.1"
   },
   "dependencies": {
+    "@markmap/element": "^1.1.2",
+    "@markmap/plugin-math": "^1.1.2",
+    "@markmap/render": "^1.1.2",
     "gray-matter": "^4.0.3",
     "katex": "^0.16.27",
     "markdown-it-texmath": "^1.0.0",

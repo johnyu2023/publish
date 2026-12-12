@@ -31,6 +31,7 @@ function getDefaultSideBar() {
         { text: '版本历史', link: '/system/history' },
         { text: 'LaTeX 规范', link: '/system/latex-spec' },
         { text: 'Mermaid 弹框测试', link: '/system/test-mermaid-modal' },
+        { text: 'Markmap 思维导图测试', link: '/system/test-markmap' },
       ]
     }
   ]
