@@ -1,4 +1,47 @@
 {
+  "math": {
+    "name": "数学之美",
+    "description": "从直观例子出发，探索数学中的规律与证明",
+    "count": 1,
+    "latestArticle": {
+      "url": "/math/junior-high-math-overview",
+      "title": "初中数据概览",
+      "date": "2026-12-12",
+      "tags": [
+        "初中数学",
+        "Markmap"
+      ],
+      "description": "用一张思维导图梳理六至八年级各学期的初中数学知识点。"
+    }
+  },
+  "system": {
+    "name": "System",
+    "description": "关于System的文章",
+    "count": 6,
+    "latestArticle": {
+      "url": "/system/test-markmap",
+      "title": "Markmap 思维导图测试",
+      "date": "2026-12-12",
+      "tags": [
+        "Markmap"
+      ],
+      "description": "用勾股定理测试思维导图的分支、缩放和数学公式"
+    }
+  },
+  "fullstack": {
+    "name": "全栈开发",
+    "description": "全栈开发势不可挡",
+    "count": 36,
+    "latestArticle": {
+      "url": "/fullstack/ai-agent-idempotency",
+      "title": "AI Agent 的接口幂等性",
+      "date": "2026-11-29",
+      "tags": [
+        "幂等性"
+      ],
+      "description": ""
+    }
+  },
   "ai": {
     "name": "人工智能",
     "description": "关于人工智能的文章",
@@ -11,23 +54,6 @@
         "Langfuse"
       ],
       "description": ""
-    }
-  },
-  "fullstack": {
-    "name": "全栈开发",
-    "description": "全栈开发势不可挡",
-    "count": 33,
-    "latestArticle": {
-      "url": "/fullstack/two-agent-workflow",
-      "title": "双 Agent 编程工作流",
-      "date": "2026-11-05",
-      "tags": [
-        "Agent",
-        "SDD",
-        "Codex",
-        "Claude Code"
-      ],
-      "description": "构建可验证的 AI 辅助编程工作流：规范驱动、角色分工与独立审核"
     }
   },
   "trader": {
@@ -80,20 +106,6 @@
         "Audio Caption"
       ],
       "description": ""
-    }
-  },
-  "system": {
-    "name": "System",
-    "description": "关于System的文章",
-    "count": 5,
-    "latestArticle": {
-      "url": "/system/history",
-      "title": "网站开发历史",
-      "date": "2026-01-08",
-      "tags": [
-        "History"
-      ],
-      "description": "记录本站开发的重要节点"
     }
   },
   "foundation": {
