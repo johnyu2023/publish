@@ -85,7 +85,7 @@
     "math": {
       "name": "数学之美",
       "description": "从直观例子出发，探索数学中的规律与证明",
-      "count": 1,
+      "count": 2,
       "latestArticle": {
         "url": "/math/junior-high-math-overview",
         "title": "初中数据概览",
@@ -170,6 +170,6 @@
       "url": "/fullstack/python-javascript-java-oop"
     }
   ],
-  "totalArticles": 120,
-  "generatedAt": "2026-12-12T03:24:42.162Z"
+  "totalArticles": 121,
+  "generatedAt": "2026-12-12T03:51:33.246Z"
 }
